@@ -1,0 +1,76 @@
+form {
+background-image: url(Москва1.jpg);
+background-size: cover;
+background-repeat: no-repeat;
+background-position: center;
+height: 600px;
+background-attachment: fixed;
+font-family: 'Montserrat', sans-serif;
+}
+
+#ikonka {
+    height: 60px;
+}
+.form, for {
+    color: chartreuse;
+    font-weight: bold
+} 
+
+.form-groop {
+    margin-bottom: 25px;
+}
+
+input {
+    width: 18%;
+    padding: 10px;
+    border: 2px solid #2db6ec;
+    border-radius: 12px;
+    font-size: 20px;
+}
+
+.error-message{
+    display: none;
+    color:  rgb(255, 0, 0);
+    font-size: 14px;
+    margin-top: 5px;
+}
+
+/* стили для валидного поля */
+input:valid {
+    border-color: rgb(7, 49, 240);
+    background-color: rgb(255, 255, 0);
+}
+
+/* стили для невалидного поля */
+input:invalid {
+    border-color: crimson;
+    background-color: rgb(19, 233, 83);
+}
+
+input:valid + .error-message {
+    display: block;
+}
+
+.form, button {
+   width: 250px;
+   height: 60px;
+   background-color: aqua;
+   color: #0616ff;
+   display: block;
+   margin: 45px, 40px 100px;
+   transition: 1s;
+}
+
+.form, button {  /* При наведении мышки */
+transition: 1s;
+background-color: rgb(170, 226, 15);  
+border-radius: 10px;
+width: 260px;
+height: 65px;
+cursor: pointer;
+}
+
+.form, button:active {   /* Состояние клика */
+background-color: rgb(245, 239, 239);  
+border-radius: 50px;
+}

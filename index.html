@@ -1,1 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Doc-Ser</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+    <form action="#" method="POCT"> 
+        <img id="ikonka" src="Thricolore.jpg">
+        <div class="form-group">
+            <label for="email"><h4>Email:</h4></label>
+            <input type="email" id="email" name="email" reguired placeholder="example@gmail.com">
+            </div class="error-message">Пожалуйста введите коректный адресс email</div>
+        </div>
 
+        <div class="form-group">
+            <label for="password"><h4>Пароль:</h4></label>
+            <input type="password" id="password" name="password" reguired minlength="8" placeholder="cthutq68">
+            </div class="error-message">Пароль должен состоять из 8 символов</div>
+        </div>
+
+        <div class="form-group">
+            <label for="phone"><h4>Телефон:</h4></label>
+            <input type="phone" id="phone" name="phone" pattern="[0-9](10)" placeholder="+79002003004">
+        </div>
+
+        <div for="user_city"><h2>Выберите страну проживания:</h2></label>
+            <select name="city" id="user_city">
+            <option value="Rus">Россия</option>
+            <option value="Cn">Китай</option>
+            <option value="Ua">Америка</option>
+            </select>
+            
+            <button type="submit">Отправка ИНФОРМАЦИИ</button>
+        </div>
+
+</body>
+</html>
